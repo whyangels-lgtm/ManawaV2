@@ -1,0 +1,1 @@
+{"name": "MANAWA - Return to your breath", "short_name": "MANAWA", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#eee3d4", "theme_color": "#f4d8a0", "icons": [{"src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
