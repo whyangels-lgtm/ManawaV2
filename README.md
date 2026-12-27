@@ -1,9 +1,19 @@
-# MANAWA Android PWA development build
+# MANAWA v5 | Android PWA development build
 
-Upload **the contents of this ZIP** to the root of a GitHub repository (not the enclosing folder). Enable Settings > Pages > Deploy from a branch > main / (root). Visit the resulting HTTPS Pages URL in Android Chrome, then use Add to Home screen / Install app.
+A redesigned GitHub Pages-ready version with warmer visual styling, responsive portrait/landscape practice player, Today/Practice/Library/My space screens, 150 draft pose records, and 50 sequence families with 350 timed variants.
 
-Included: 150 draft pose records, 50 curated sequences with 350 v7 duration variants, selection by type/time/mood, available-equipment filtering, excluded poses, a timed Next/Back/Pause player, library, local preferences/history, portrait/landscape CSS and offline caching.
+## Publish
+1. Extract the ZIP and upload **all its contents** into the root of a GitHub repository.
+2. In Settings > Pages choose **Deploy from a branch**, `main`, `/ (root)`.
+3. Open the HTTPS GitHub Pages address in Android Chrome. Use Chrome's install / Add to Home screen option if offered.
 
-**Limitations:** Only 3 approved-style illustrations are included; the other poses display an honest no-artwork state. No automatic pose substitution. Timing tolerance is within 60 seconds, not exact. The v7 source uses breathingPauseSeconds for four corrections; this build displays that time in the player. All practice content and transitions require qualified yoga-instructor review. Android hardware and install/offline testing remain outstanding. Do not publish as a medically or instructor-validated yoga product.
+## Image contract
+`data/image-manifest.json` lists **all 150 permanent filenames**, one per pose. Every pose also has `image: "assets/poses/<pose-id>.webp"` in `data/poses.json`. When artwork is approved, save its individual WebP file to that path without changing any JavaScript. The app will then show the illustration in the practice player; missing art stays visibly pending. This avoids mismatched or duplicate images. Only 3 art assets are included now.
+
+## Important limitations
+- This is a development build, not a verified final product. Yoga instructions and transitions require qualified instructor review.
+- The Android device layout, PWA installation, offline caching and real-time timer have not been tested on a phone.
+- Sequence timing is approximate (within 60 seconds). There is no automatic pose substitution or custom sequence editor in this build.
+- Google Fonts are an optional online enhancement; system font fallbacks remain available offline.
 
 Visuals in this file were generated with Microsoft Copilot.
