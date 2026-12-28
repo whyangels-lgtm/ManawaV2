@@ -1,757 +1,302 @@
-{
-  "schemaVersion": 1,
-  "imageRoot": "assets/poses/",
-  "filenameRule": "<pose-id>.webp",
-  "records": [
-    {
-      "poseId": "mountain",
-      "path": "assets/poses/mountain.webp",
-      "status": "available"
-    },
-    {
-      "poseId": "easy-seat",
-      "path": "assets/poses/easy-seat.webp",
-      "status": "available"
-    },
-    {
-      "poseId": "chair-seat",
-      "path": "assets/poses/chair-seat.webp",
-      "status": "available"
-    },
-    {
-      "poseId": "seated-side",
-      "path": "assets/poses/seated-side.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-twist",
-      "path": "assets/poses/seated-twist.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "neck-release",
-      "path": "assets/poses/neck-release.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "shoulder-roll",
-      "path": "assets/poses/shoulder-roll.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wrist-mobility",
-      "path": "assets/poses/wrist-mobility.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "cat-cow",
-      "path": "assets/poses/cat-cow.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "child",
-      "path": "assets/poses/child.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "tabletop",
-      "path": "assets/poses/tabletop.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "bird-dog",
-      "path": "assets/poses/bird-dog.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "low-lunge",
-      "path": "assets/poses/low-lunge.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "puppy",
-      "path": "assets/poses/puppy.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "down-dog",
-      "path": "assets/poses/down-dog.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "forward-fold",
-      "path": "assets/poses/forward-fold.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "half-lift",
-      "path": "assets/poses/half-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-pose",
-      "path": "assets/poses/chair-pose.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "warrior-one",
-      "path": "assets/poses/warrior-one.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "warrior-two",
-      "path": "assets/poses/warrior-two.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "triangle",
-      "path": "assets/poses/triangle.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-angle",
-      "path": "assets/poses/side-angle.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "tree",
-      "path": "assets/poses/tree.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "heel-raise",
-      "path": "assets/poses/heel-raise.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-side",
-      "path": "assets/poses/standing-side.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-calf",
-      "path": "assets/poses/standing-calf.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "figure-four",
-      "path": "assets/poses/figure-four.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-forward",
-      "path": "assets/poses/seated-forward.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "butterfly",
-      "path": "assets/poses/butterfly.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "staff",
-      "path": "assets/poses/staff.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-knees",
-      "path": "assets/poses/supine-knees.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-twist",
-      "path": "assets/poses/supine-twist.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "bridge",
-      "path": "assets/poses/bridge.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "pelvic-tilt",
-      "path": "assets/poses/pelvic-tilt.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "reclined-hamstring",
-      "path": "assets/poses/reclined-hamstring.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "reclined-figure",
-      "path": "assets/poses/reclined-figure.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "happy-baby",
-      "path": "assets/poses/happy-baby.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "legs-chair",
-      "path": "assets/poses/legs-chair.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "constructive-rest",
-      "path": "assets/poses/constructive-rest.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying",
-      "path": "assets/poses/side-lying.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "restorative-fold",
-      "path": "assets/poses/restorative-fold.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "ankle-circles",
-      "path": "assets/poses/ankle-circles.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-march",
-      "path": "assets/poses/seated-march.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-march",
-      "path": "assets/poses/standing-march.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "sphinx",
-      "path": "assets/poses/sphinx.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "cobra",
-      "path": "assets/poses/cobra.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "locust",
-      "path": "assets/poses/locust.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "thread-needle",
-      "path": "assets/poses/thread-needle.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "savasana",
-      "path": "assets/poses/savasana.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wide-knee-rest",
-      "path": "assets/poses/wide-knee-rest.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-cat-cow",
-      "path": "assets/poses/seated-cat-cow.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-side-bend",
-      "path": "assets/poses/chair-side-bend.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-twist",
-      "path": "assets/poses/chair-twist.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-forward-fold",
-      "path": "assets/poses/chair-forward-fold.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-down-dog",
-      "path": "assets/poses/wall-down-dog.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-push",
-      "path": "assets/poses/wall-push.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-hip-circles",
-      "path": "assets/poses/standing-hip-circles.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-quad",
-      "path": "assets/poses/standing-quad.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-wipers",
-      "path": "assets/poses/supine-wipers.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "reclined-butterfly",
-      "path": "assets/poses/reclined-butterfly.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying-clam",
-      "path": "assets/poses/side-lying-clam.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-squat",
-      "path": "assets/poses/supported-squat.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-ankle-flex",
-      "path": "assets/poses/seated-ankle-flex.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-mountain",
-      "path": "assets/poses/wall-mountain.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-tandem",
-      "path": "assets/poses/supported-tandem.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-side-step",
-      "path": "assets/poses/supported-side-step.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-toe-taps",
-      "path": "assets/poses/supported-toe-taps.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-hip-hinge",
-      "path": "assets/poses/standing-hip-hinge.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-plank",
-      "path": "assets/poses/wall-plank.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-chest-lift",
-      "path": "assets/poses/standing-chest-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-hamstring",
-      "path": "assets/poses/chair-hamstring.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-calf-strap",
-      "path": "assets/poses/seated-calf-strap.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "reclined-heel-slides",
-      "path": "assets/poses/reclined-heel-slides.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "single-knee-hug",
-      "path": "assets/poses/single-knee-hug.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-march",
-      "path": "assets/poses/supine-march.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "tabletop-rock",
-      "path": "assets/poses/tabletop-rock.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "kneeling-side-reach",
-      "path": "assets/poses/kneeling-side-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-half-kneel",
-      "path": "assets/poses/supported-half-kneel.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-scapular-squeeze",
-      "path": "assets/poses/seated-scapular-squeeze.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-arm-circles",
-      "path": "assets/poses/seated-arm-circles.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-wrist-extension",
-      "path": "assets/poses/seated-wrist-extension.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-heel-raise",
-      "path": "assets/poses/chair-heel-raise.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-toe-raise",
-      "path": "assets/poses/chair-toe-raise.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-knee-opening",
-      "path": "assets/poses/chair-knee-opening.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-side-leg-lift",
-      "path": "assets/poses/supported-side-leg-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-back-leg-lift",
-      "path": "assets/poses/supported-back-leg-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-step-back",
-      "path": "assets/poses/supported-step-back.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-shoulder-slide",
-      "path": "assets/poses/wall-shoulder-slide.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-chest-stretch",
-      "path": "assets/poses/wall-chest-stretch.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-arm-reach",
-      "path": "assets/poses/supine-arm-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-knee-fallout",
-      "path": "assets/poses/supine-knee-fallout.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "tabletop-leg-slide",
-      "path": "assets/poses/tabletop-leg-slide.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying-open-book",
-      "path": "assets/poses/side-lying-open-book.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-breath-awareness",
-      "path": "assets/poses/seated-breath-awareness.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-belly-breath",
-      "path": "assets/poses/supported-belly-breath.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-palms-open",
-      "path": "assets/poses/seated-palms-open.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-elbow-open",
-      "path": "assets/poses/seated-elbow-open.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-side-shift",
-      "path": "assets/poses/seated-side-shift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-leg-extension",
-      "path": "assets/poses/chair-leg-extension.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-arm-sweep",
-      "path": "assets/poses/standing-arm-sweep.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-weight-shift",
-      "path": "assets/poses/standing-weight-shift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-diagonal-reach",
-      "path": "assets/poses/supported-diagonal-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wall-forearm-rest",
-      "path": "assets/poses/wall-forearm-rest.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-foot-press",
-      "path": "assets/poses/supine-foot-press.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-arm-snow-angel",
-      "path": "assets/poses/supine-arm-snow-angel.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying-leg-slide",
-      "path": "assets/poses/side-lying-leg-slide.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "kneeling-arm-reach",
-      "path": "assets/poses/kneeling-arm-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-rest-on-bolster",
-      "path": "assets/poses/supported-rest-on-bolster.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-box-breath-natural",
-      "path": "assets/poses/seated-box-breath-natural.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-grounding-touch",
-      "path": "assets/poses/seated-grounding-touch.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-head-turn",
-      "path": "assets/poses/seated-head-turn.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-chin-nod",
-      "path": "assets/poses/seated-chin-nod.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-shoulder-shrug",
-      "path": "assets/poses/seated-shoulder-shrug.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-finger-spread",
-      "path": "assets/poses/seated-finger-spread.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-wall-reach",
-      "path": "assets/poses/standing-wall-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-foot-roll",
-      "path": "assets/poses/standing-foot-roll.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-knee-soften",
-      "path": "assets/poses/standing-knee-soften.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-rear-heel-press",
-      "path": "assets/poses/standing-rear-heel-press.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-palm-turn",
-      "path": "assets/poses/supine-palm-turn.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-ankle-pumps",
-      "path": "assets/poses/supine-ankle-pumps.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying-rib-breath",
-      "path": "assets/poses/side-lying-rib-breath.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-kneeling-rest",
-      "path": "assets/poses/supported-kneeling-rest.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "restorative-hand-heart",
-      "path": "assets/poses/restorative-hand-heart.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-supported-mountain",
-      "path": "assets/poses/chair-supported-mountain.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-shoulder-blade-glide",
-      "path": "assets/poses/seated-shoulder-blade-glide.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-forearm-turn",
-      "path": "assets/poses/seated-forearm-turn.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-side-leg-slide",
-      "path": "assets/poses/chair-side-leg-slide.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "chair-seated-heel-slide",
-      "path": "assets/poses/chair-seated-heel-slide.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-wall-posture",
-      "path": "assets/poses/standing-wall-posture.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-arm-opening",
-      "path": "assets/poses/standing-arm-opening.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-cross-body-reach",
-      "path": "assets/poses/standing-cross-body-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-side-tap",
-      "path": "assets/poses/supported-side-tap.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-foot-lift",
-      "path": "assets/poses/standing-foot-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-knee-pillow-squeeze",
-      "path": "assets/poses/supine-knee-pillow-squeeze.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supine-shoulder-settle",
-      "path": "assets/poses/supine-shoulder-settle.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying-knee-stack",
-      "path": "assets/poses/side-lying-knee-stack.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "kneeling-forearm-tabletop",
-      "path": "assets/poses/kneeling-forearm-tabletop.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "restorative-seated-pause",
-      "path": "assets/poses/restorative-seated-pause.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "gate-pose-supported",
-      "path": "assets/poses/gate-pose-supported.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "standing-crescent-reach",
-      "path": "assets/poses/standing-crescent-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "wide-leg-half-fold",
-      "path": "assets/poses/wide-leg-half-fold.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "shallow-goddess",
-      "path": "assets/poses/shallow-goddess.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-side-lunge",
-      "path": "assets/poses/supported-side-lunge.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-wide-leg-reach",
-      "path": "assets/poses/seated-wide-leg-reach.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "seated-one-leg-fold",
-      "path": "assets/poses/seated-one-leg-fold.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-reverse-table",
-      "path": "assets/poses/supported-reverse-table.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "kneeling-low-arm-lift",
-      "path": "assets/poses/kneeling-low-arm-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "reclined-side-body-length",
-      "path": "assets/poses/reclined-side-body-length.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "side-lying-upper-leg-lift",
-      "path": "assets/poses/side-lying-upper-leg-lift.webp",
-      "status": "pending"
-    },
-    {
-      "poseId": "supported-resting-squat",
-      "path": "assets/poses/supported-resting-squat.webp",
-      "status": "pending"
-    }
-  ]
-}
+[
+  {
+    "id": "mountain",
+    "name": "Mountain Pose",
+    "path": "assets/poses/mountain.webp",
+    "status": "pending"
+  },
+  {
+    "id": "easy-seat",
+    "name": "Easy Seat",
+    "path": "assets/poses/easy-seat.webp",
+    "status": "pending"
+  },
+  {
+    "id": "chair-seat",
+    "name": "Supported Chair Seat",
+    "path": "assets/poses/chair-seat.webp",
+    "status": "pending"
+  },
+  {
+    "id": "seated-side",
+    "name": "Seated Side Stretch",
+    "path": "assets/poses/seated-side.webp",
+    "status": "pending"
+  },
+  {
+    "id": "seated-twist",
+    "name": "Gentle Seated Twist",
+    "path": "assets/poses/seated-twist.webp",
+    "status": "pending"
+  },
+  {
+    "id": "neck-release",
+    "name": "Gentle Neck Release",
+    "path": "assets/poses/neck-release.webp",
+    "status": "pending"
+  },
+  {
+    "id": "shoulder-roll",
+    "name": "Shoulder Rolls",
+    "path": "assets/poses/shoulder-roll.webp",
+    "status": "pending"
+  },
+  {
+    "id": "wrist-mobility",
+    "name": "Wrist Circles",
+    "path": "assets/poses/wrist-mobility.webp",
+    "status": "pending"
+  },
+  {
+    "id": "cat-cow",
+    "name": "Cat and Cow",
+    "path": "assets/poses/cat-cow.webp",
+    "status": "pending"
+  },
+  {
+    "id": "child",
+    "name": "Supported Child's Pose",
+    "path": "assets/poses/child.webp",
+    "status": "pending"
+  },
+  {
+    "id": "tabletop",
+    "name": "Tabletop",
+    "path": "assets/poses/tabletop.webp",
+    "status": "pending"
+  },
+  {
+    "id": "bird-dog",
+    "name": "Supported Bird Dog",
+    "path": "assets/poses/bird-dog.webp",
+    "status": "pending"
+  },
+  {
+    "id": "low-lunge",
+    "name": "Low Lunge",
+    "path": "assets/poses/low-lunge.webp",
+    "status": "pending"
+  },
+  {
+    "id": "puppy",
+    "name": "Supported Puppy Stretch",
+    "path": "assets/poses/puppy.webp",
+    "status": "pending"
+  },
+  {
+    "id": "down-dog",
+    "name": "Gentle Downward Dog",
+    "path": "assets/poses/down-dog.webp",
+    "status": "pending"
+  },
+  {
+    "id": "forward-fold",
+    "name": "Soft Standing Fold",
+    "path": "assets/poses/forward-fold.webp",
+    "status": "pending"
+  },
+  {
+    "id": "half-lift",
+    "name": "Supported Half Lift",
+    "path": "assets/poses/half-lift.webp",
+    "status": "pending"
+  },
+  {
+    "id": "chair-pose",
+    "name": "Gentle Chair Pose",
+    "path": "assets/poses/chair-pose.webp",
+    "status": "pending"
+  },
+  {
+    "id": "warrior-one",
+    "name": "Supported Warrior I",
+    "path": "assets/poses/warrior-one.webp",
+    "status": "pending"
+  },
+  {
+    "id": "warrior-two",
+    "name": "Warrior II",
+    "path": "assets/poses/warrior-two.webp",
+    "status": "pending"
+  },
+  {
+    "id": "triangle",
+    "name": "Supported Triangle",
+    "path": "assets/poses/triangle.webp",
+    "status": "pending"
+  },
+  {
+    "id": "side-angle",
+    "name": "Supported Side Angle",
+    "path": "assets/poses/side-angle.webp",
+    "status": "pending"
+  },
+  {
+    "id": "tree",
+    "name": "Supported Tree Pose",
+    "path": "assets/poses/tree.webp",
+    "status": "pending"
+  },
+  {
+    "id": "heel-raise",
+    "name": "Supported Heel Raises",
+    "path": "assets/poses/heel-raise.webp",
+    "status": "pending"
+  },
+  {
+    "id": "standing-side",
+    "name": "Standing Side Reach",
+    "path": "assets/poses/standing-side.webp",
+    "status": "pending"
+  },
+  {
+    "id": "standing-calf",
+    "name": "Wall Calf Stretch",
+    "path": "assets/poses/standing-calf.webp",
+    "status": "pending"
+  },
+  {
+    "id": "figure-four",
+    "name": "Chair Figure Four",
+    "path": "assets/poses/figure-four.webp",
+    "status": "pending"
+  },
+  {
+    "id": "seated-forward",
+    "name": "Supported Seated Fold",
+    "path": "assets/poses/seated-forward.webp",
+    "status": "pending"
+  },
+  {
+    "id": "butterfly",
+    "name": "Supported Butterfly",
+    "path": "assets/poses/butterfly.webp",
+    "status": "pending"
+  },
+  {
+    "id": "staff",
+    "name": "Staff Pose",
+    "path": "assets/poses/staff.webp",
+    "status": "pending"
+  },
+  {
+    "id": "supine-knees",
+    "name": "Knees to Chest",
+    "path": "assets/poses/supine-knees.webp",
+    "status": "pending"
+  },
+  {
+    "id": "supine-twist",
+    "name": "Reclined Gentle Twist",
+    "path": "assets/poses/supine-twist.webp",
+    "status": "pending"
+  },
+  {
+    "id": "bridge",
+    "name": "Supported Bridge",
+    "path": "assets/poses/bridge.webp",
+    "status": "pending"
+  },
+  {
+    "id": "pelvic-tilt",
+    "name": "Pelvic Tilts",
+    "path": "assets/poses/pelvic-tilt.webp",
+    "status": "pending"
+  },
+  {
+    "id": "reclined-hamstring",
+    "name": "Reclined Hamstring Stretch",
+    "path": "assets/poses/reclined-hamstring.webp",
+    "status": "pending"
+  },
+  {
+    "id": "reclined-figure",
+    "name": "Reclined Figure Four",
+    "path": "assets/poses/reclined-figure.webp",
+    "status": "pending"
+  },
+  {
+    "id": "happy-baby",
+    "name": "Supported Happy Baby",
+    "path": "assets/poses/happy-baby.webp",
+    "status": "pending"
+  },
+  {
+    "id": "legs-chair",
+    "name": "Legs on Chair",
+    "path": "assets/poses/legs-chair.webp",
+    "status": "pending"
+  },
+  {
+    "id": "constructive-rest",
+    "name": "Constructive Rest",
+    "path": "assets/poses/constructive-rest.webp",
+    "status": "pending"
+  },
+  {
+    "id": "side-lying",
+    "name": "Supported Side-Lying Rest",
+    "path": "assets/poses/side-lying.webp",
+    "status": "pending"
+  },
+  {
+    "id": "restorative-fold",
+    "name": "Supported Forward Rest",
+    "path": "assets/poses/restorative-fold.webp",
+    "status": "pending"
+  },
+  {
+    "id": "ankle-circles",
+    "name": "Ankle Circles",
+    "path": "assets/poses/ankle-circles.webp",
+    "status": "pending"
+  },
+  {
+    "id": "seated-march",
+    "name": "Seated March",
+    "path": "assets/poses/seated-march.webp",
+    "status": "pending"
+  },
+  {
+    "id": "standing-march",
+    "name": "Supported Standing March",
+    "path": "assets/poses/standing-march.webp",
+    "status": "pending"
+  },
+  {
+    "id": "sphinx",
+    "name": "Low Sphinx",
+    "path": "assets/poses/sphinx.webp",
+    "status": "pending"
+  },
+  {
+    "id": "cobra",
+    "name": "Low Cobra",
+    "path": "assets/poses/cobra.webp",
+    "status": "pending"
+  },
+  {
+    "id": "locust",
+    "name": "Gentle Locust",
+    "path": "assets/poses/locust.webp",
+    "status": "pending"
+  },
+  {
+    "id": "thread-needle",
+    "name": "Thread the Needle",
+    "path": "assets/poses/thread-needle.webp",
+    "status": "pending"
+  },
+  {
+    "id": "wide-knee-rest",
+    "name": "Wide-Knee Supported Rest",
+    "path": "assets/poses/wide-knee-rest.webp",
+    "status": "pending"
+  },
+  {
+    "id": "savasana",
+    "name": "Savasana",
+    "path": "assets/poses/savasana.webp",
+    "status": "pending"
+  }
+]

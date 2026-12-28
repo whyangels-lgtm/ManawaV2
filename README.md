@@ -1,17 +1,17 @@
-# MANAWA v6 | Mock-up-led Android PWA development build
+# MANAWA v9 Android development build
 
-Rebuild of the supplied visual concept: opening ritual, Today, duration selector, practice player, Savasana, searchable library, pose detail accordions, saved and settings. Responsive phone/tablet layouts.
+This is a reconstructed, functional development build based on the available MANAWA v3 source and the supplied design reference. It is **not** a verified patch of the unavailable v8 ZIP. Includes 50 pose records available in the recovered v3 source and the source sequence library embedded in `index.html`; it does not claim the previously described v7 timing corrections are incorporated.
 
-## Deploy
-Extract the ZIP and upload its contents (including index.html, assets, data, css and js) to the root of a GitHub repository. In Settings > Pages choose Deploy from a branch, main, root. Open the HTTPS GitHub Pages URL in Android Chrome.
+## GitHub Pages
+Upload the **contents** of this folder to the repository root. Settings > Pages > Deploy from branch > main > /(root). Open the Pages URL in Android Chrome. Clear old installed app/site storage if a previous service worker keeps serving stale files (this also removes local preferences; export backup first).
 
-## Image filenames
-All 150 pose IDs and paths are reserved in data/image-manifest.json and data/poses.json. Save future individual illustrations as assets/poses/<pose-id>.webp. The player and detail screen automatically attempt that path, with an honest pending state when the asset is missing.
+## Functionality
+Today, Practice, Library, Saved, Settings; duration selection, pose exclusions, practice timer, local preferences and history. Offline shell caching uses service-worker.js. Image paths reserved in `data/image-manifest.json`; images not included. Installability requires proper icons and HTTPS; GitHub Pages provides HTTPS.
 
-## Status and caveats
-- Contains 150 draft pose records, 50 sequence families and 350 timed variants; no yoga instructor approval.
-- Only three individual pose images exist. Botanical and landscape illustrations are decorative.
-- Maramataka is explicitly unverified rather than fabricated. Ambience selection is visual only, not a licensed audio player. Savasana is a dedicated screen, with a manual completion button.
-- Android installation, offline and rotation behaviour still require real-device testing. This is a development build.
+## Known limitations
+Actual Android Chrome portrait/landscape and offline interaction testing not completed. Sequence guidance is draft, not yoga-instructor approved. Maramataka/moon calculation is astronomical approximation, not a verified cultural calendar. Sound ambience and complete image assets are not included. Sequence timing may not reflect the latest previously reported v7 revisions. Do not market as a finished wellness product.
 
-Visuals in this file were generated with Microsoft Copilot.
+## Asset policy
+Individual WebP image for each included pose at `assets/poses/<pose-id>.webp`. Missing art should not block text-based practice. The remaining 100 pose records and latest v7 sequence timing data were not available in the recovered files and must be restored before claiming the full 150-pose library.
+
+Visual in this file was generated with Microsoft Copilot (source artwork in earlier project versions; this package does not include generated artwork).
