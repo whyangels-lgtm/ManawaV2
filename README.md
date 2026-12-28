@@ -1,19 +1,17 @@
-# MANAWA v5 | Android PWA development build
+# MANAWA v6 | Mock-up-led Android PWA development build
 
-A redesigned GitHub Pages-ready version with warmer visual styling, responsive portrait/landscape practice player, Today/Practice/Library/My space screens, 150 draft pose records, and 50 sequence families with 350 timed variants.
+Rebuild of the supplied visual concept: opening ritual, Today, duration selector, practice player, Savasana, searchable library, pose detail accordions, saved and settings. Responsive phone/tablet layouts.
 
-## Publish
-1. Extract the ZIP and upload **all its contents** into the root of a GitHub repository.
-2. In Settings > Pages choose **Deploy from a branch**, `main`, `/ (root)`.
-3. Open the HTTPS GitHub Pages address in Android Chrome. Use Chrome's install / Add to Home screen option if offered.
+## Deploy
+Extract the ZIP and upload its contents (including index.html, assets, data, css and js) to the root of a GitHub repository. In Settings > Pages choose Deploy from a branch, main, root. Open the HTTPS GitHub Pages URL in Android Chrome.
 
-## Image contract
-`data/image-manifest.json` lists **all 150 permanent filenames**, one per pose. Every pose also has `image: "assets/poses/<pose-id>.webp"` in `data/poses.json`. When artwork is approved, save its individual WebP file to that path without changing any JavaScript. The app will then show the illustration in the practice player; missing art stays visibly pending. This avoids mismatched or duplicate images. Only 3 art assets are included now.
+## Image filenames
+All 150 pose IDs and paths are reserved in data/image-manifest.json and data/poses.json. Save future individual illustrations as assets/poses/<pose-id>.webp. The player and detail screen automatically attempt that path, with an honest pending state when the asset is missing.
 
-## Important limitations
-- This is a development build, not a verified final product. Yoga instructions and transitions require qualified instructor review.
-- The Android device layout, PWA installation, offline caching and real-time timer have not been tested on a phone.
-- Sequence timing is approximate (within 60 seconds). There is no automatic pose substitution or custom sequence editor in this build.
-- Google Fonts are an optional online enhancement; system font fallbacks remain available offline.
+## Status and caveats
+- Contains 150 draft pose records, 50 sequence families and 350 timed variants; no yoga instructor approval.
+- Only three individual pose images exist. Botanical and landscape illustrations are decorative.
+- Maramataka is explicitly unverified rather than fabricated. Ambience selection is visual only, not a licensed audio player. Savasana is a dedicated screen, with a manual completion button.
+- Android installation, offline and rotation behaviour still require real-device testing. This is a development build.
 
 Visuals in this file were generated with Microsoft Copilot.
